@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Drink Menu</string>
+    <string name="drink_detail">รายละเอียดเครื่องดื่ม</string>
+    <string name="price_format">฿%d</string>
+    <string name="baht">บาท</string>
+</resources>

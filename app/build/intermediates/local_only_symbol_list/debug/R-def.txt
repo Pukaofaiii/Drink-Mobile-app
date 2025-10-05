@@ -1,0 +1,32 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color background
+color black
+color card_background
+color price_color
+color primary
+color primary_dark
+color text_primary
+color text_secondary
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id detailDrinkDescription
+id detailDrinkImage
+id detailDrinkName
+id detailDrinkPrice
+id drinkImage
+id drinkName
+id drinkPrice
+id recyclerView
+layout activity_drink_detail
+layout activity_main
+layout item_drink
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string baht
+string drink_detail
+string price_format
+style Theme.DrinkMenu
